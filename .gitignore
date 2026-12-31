@@ -25,3 +25,6 @@ Thumbs.db
 *.safetensors
 *.gguf
 .cache/
+
+# IDE / Extension generated
+.github/modernize/
