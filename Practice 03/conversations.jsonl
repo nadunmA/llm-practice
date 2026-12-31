@@ -1,0 +1,5 @@
+{"ticket_id":"T001","messages":[{"role":"user","content":"My payment failed."},{"role":"assistant","content":"Please check your payment method."}]}
+{"ticket_id":"T002","messages":[{"role":"user","content":"The application crashes."},{"role":"assistant","content":"Please try restarting the application."}]}
+{"ticket_id":"T003","messages":[{"role":"user","content":"I need a refund."},{"role":"assistant","content":"Please submit a refund request."}]}
+{"ticket_id":"T004","messages":[{"role":"user","content":"I cannot log in."},{"role":"assistant","content":"Please reset your password."}]}
+{"ticket_id":"T005","messages":[{"role":"user","content":"My account is locked."},{"role":"assistant","content":"Please contact account support."}]}
